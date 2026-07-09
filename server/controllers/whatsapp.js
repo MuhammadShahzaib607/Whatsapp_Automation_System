@@ -266,7 +266,7 @@ if (/^bot$/i.test(rawMessage)) {
                     matchedTemplate = "welcome_user";
                 }
 
-                else if (rawMessage === "Website Developer" || "Website Development") {
+                else if (rawMessage === "Website Developer" || rawMessage === "Website Development") {
                     matchedTemplate = "website_development_service";
                 }
                 else if (rawMessage === "Digital Marketing") {
